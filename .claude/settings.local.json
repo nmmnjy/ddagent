@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(dir \"D:\\\\Projects\\\\ddagent\")",
+      "Bash(dir /b /a:D \"D:\\\\Projects\\\\ddagent\")",
+      "Bash(dir /b \"D:\\\\Projects\\\\ddagent\")",
+      "Bash(python -c \"import os; [print\\(d\\) for d in os.listdir\\(''.''\\) if os.path.isdir\\(d\\)]\")",
+      "Bash(python -c \"import os; files = [f for f in os.listdir\\(''.''\\) if not os.path.isdir\\(f\\)]; [print\\(f\\) for f in sorted\\(files\\)]\")"
+    ]
+  }
+}
